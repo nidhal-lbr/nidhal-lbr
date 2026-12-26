@@ -59,16 +59,13 @@ I am an IT enthusiast with a strong passion for **cloud computing**, **DevOps**,
   <a href="https://www.linkedin.com/in/nidhal-labri/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" title="LinkedIn" />
   </a>
-  <a href="https://x.com/Nidhal_labri" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="X / Twitter" title="X / Twitter" />
-  </a>
   <a href="mailto:nidhal.labri@gmail.com" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" title="Gmail" />
   </a>
   <a href="https://discord.com/users/nidhallabri" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="Discord" title="nidhallabri" />
   </a>
-  <a href="https://api.whatsapp.com/send/?phone=+213656622816" target="_blank">
+  <a href="https://api.whatsapp.com/send/?phone=" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="52" height="40" alt="WhatsApp" title="WhatsApp" />
   </a>
 </div>
